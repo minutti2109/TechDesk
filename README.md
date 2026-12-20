@@ -9,10 +9,10 @@ Aplicación web full-stack para gestionar un taller de soporte técnico y manten
 ## Arquitectura
 
 ```mermaid
-flowchart LR
-    U[Navegador Web] --> F["Frontend (React 19 + Vite + Tailwind v4)"]
-    F -->|"/api (REST + JWT)"| B["Backend (Node.js + Express 5)"]
-    B -->|"SQL + Transacciones"| D[("SQLite (node:sqlite, WAL)")]
+graph LR
+    U[Navegador Web] --> F["Frontend - React 19, Vite, Tailwind v4"]
+    F -->|REST y JWT| B["Backend - Node.js y Express 5"]
+    B -->|SQL y Transacciones| D[("SQLite - WAL")]
 ```
 
 ---
